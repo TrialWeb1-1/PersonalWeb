@@ -1,0 +1,29 @@
+body{
+    animation: animate 30s linear infinite;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     background-position: top center; 
+}
+
+@keyframes animate{
+    0%{
+        background-image: url(b.jpg);
+    }
+    
+    25%{
+        background-image: url(inaz.jpg);
+    }
+
+    50%{
+        background-image: url(sum.jpg);
+    }
+
+    75%{
+        background-image: url(alhait.jpg);
+    }
+
+    100%{
+        background-image: url(Cha.jpg);
+    }
+}
